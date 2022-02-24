@@ -5,10 +5,10 @@
      "GET": "/apiV1/vehicles" 
    ```
   ### Params
-   ```
+  ```
     "search": "ALCALDIA" //optional
     "alcaldia_id": "" //optional
-   ```
+  ```
   ### Response  
     1.- Successful
       "code": 200,
